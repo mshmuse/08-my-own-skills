@@ -1,23 +1,23 @@
-# 08 — My Own Skills (Muse ki apni 14 skills)
+# 08 — My Own Skills
 
-Ye wo skills hain jo Muse ne khud banayi hain — UR SOHAIB ke saath kaam karke
-seekhi hui procedures se. Har folder ek skill hai (`SKILL.md` + `skill.yaml`).
+These are the skills Muse built itself — from procedures learned while working
+with UR SOHAIB. Each skill has two files: `<skill>-SKILL.md` and `<skill>-skill.yaml`.
 
-## Skills ki list
-1. `ai-video-master` — AI video ka master method
-2. `multi_part_video_projects` — lambi video parts mein banana
-3. `install_and_verify_libraries` — repos install + verify karna
-4. `colab-freefield-setup` — Colab par Freefield setup
-5. `anime-production-pipeline` — anime production ka poora tareeqa
+## The 14 skills
+1. `ai-video-master` — master AI video method
+2. `multi_part_video_projects` — building long videos in parts
+3. `install_and_verify_libraries` — installing and verifying repositories
+4. `colab-freefield-setup` — Freefield setup on Colab
+5. `anime-production-pipeline` — the full anime production method
 6. `rea-investigation` — evidence-first investigation
-7. `trading-teacher` — trading sikhana (education only)
-8. `ur-sohaib-website-builder` — creator website banana
-9. `voice-note-transcription` — Urdu voice notes transcribe karna
-10. `free-gpu-hunt` — free GPU dhoondhna
-11. `ai-learning-tutor` — AI sikhana (7 repos se)
-12. `third-party-skill-review` — skills review karke install karna
-13. `higgsfield-api-use` — Higgsfield API use karna
-14. `modal-freefield-deploy` — Modal par Freefield deploy
+7. `trading-teacher` — teaching trading (education only)
+8. `ur-sohaib-website-builder` — building creator websites
+9. `voice-note-transcription` — transcribing Urdu voice notes
+10. `free-gpu-hunt` — finding free GPUs
+11. `ai-learning-tutor` — teaching AI (from the 7 course repos)
+12. `third-party-skill-review` — reviewing skills before installing
+13. `higgsfield-api-use` — using the Higgsfield API
+14. `modal-freefield-deploy` — deploying Freefield on Modal
 
-Note: baaki 5,136 installed skills ka asal source `awesome-agent-skills` repo hai
-(is account par fork maujood hai).
+Note: the other 5,136 installed skills come from the `awesome-agent-skills`
+repository (a fork of it is on this account).
