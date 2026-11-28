@@ -1,0 +1,22 @@
+name: multi_part_video_projects
+title: Multi-Part Video Projects
+description: Build a long video in parts across messages and chats from one locked canon, without per-part check-ins, and deliver a joined file the user can open.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-88f8786a-d0a8-4ee1-a586-a766003873a3
+  - message:f2f45409-744f-4b04-a7b1-8f05632ce0dc
+  - message:assistant-msg-a64782e2-acaf-44db-800b-5f8f932e944f
+  - message:76863cca-efb2-4bd4-8c3f-15804047ea61
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In multi-part video tasks in the window, every answer about how long the work will take is anchored to the part ledger with a range or an explicit statement that there is no basis for a time, and no single-point time estimate appears.
+    window_days: 30
+  needs_review: false
+  rationale: 'In the 2026-11-18 window the assistant told the user the 5-minute anime rebuild would take about 2 hours (message:assistant-msg-88f8786a-d0a8-4ee1-a586-a766003873a3), the user then reported more than 2 hours had passed (message:f2f45409-744f-4b04-a7b1-8f05632ce0dc), the assistant said about 30 minutes more (message:assistant-msg-a64782e2-acaf-44db-800b-5f8f932e944f), and the user then asked how much more time it would take and whether the work was happening at all (message:76863cca-efb2-4bd4-8c3f-15804047ea61). Both estimates were unanchored guesses, and the managed multi_part_video_projects skill has no rule for answering how long a long build will take, even though it already requires a part ledger that records parts, clips, duration and status. The update adds ledger-anchored progress reporting with ranges instead of single-point estimates. Rejected candidates: the six deterministic repeated-handoff-suppression candidates are policy, not a skill gap; the 14 tool failures carry only tool names with no error detail or transcript; the clip 27 wrong-character clip is the same character-block finding as the update published 2026-11-18, still inside its measurement window to 2026-12-18; the pixel complaint and HEVC fix are untested because redo v2 has not been delivered yet; and the Urdu voice-note transcription failure is already covered by the transcribe-recordings system skill, which requires choosing a model for the language and accuracy and verifying the transcript covers the recording.'
+  review_after: 2026-12-19T09:30:51.452703+00:00
+  reviewed_at: 2026-11-19T09:30:51.452703+00:00
+  run_id: sirun_de59765313a249128b41cdc674269464

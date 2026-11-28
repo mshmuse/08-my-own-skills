@@ -1,0 +1,5 @@
+name: anime-production-pipeline
+title: Anime Production Pipeline
+description: User ki script se poora anime end-to-end banao — 9-element premium prompt rewrite, fixed character-blocks, last-frame chaining, classic-moment marking, 0.3s afade joins, frame + chain checks, aur HEVC delivery encode.
+category: Creation
+include_in_prompt: false

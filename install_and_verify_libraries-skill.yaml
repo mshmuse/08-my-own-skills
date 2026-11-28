@@ -1,0 +1,23 @@
+name: install_and_verify_libraries
+title: Install and Verify Libraries
+description: Install a set of repos or a knowledge library inside Muse and verify every item on disk before saying it is ready.
+category: Learning and customization
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-c27b51d1-d16e-41d0-9cfa-dba29148e92d
+  - message:assistant-msg-a0675cfc-2def-ec9b-1ca0-508e7941e345
+  - message:assistant-msg-fb9f1573-9051-43d0-92ae-17657a8a5585
+  - message:assistant-msg-5ab4fbd0-6901-4c93-b1c6-bf650fc56d2f
+  - message:assistant-msg-8ca32240-7bdd-28e6-b492-d9be6d4c37df
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In install or library tasks in the window, every completion claim is backed by an on-disk check with a verified count, and no unverified completion claim appears.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-11-14 the assistant told the user it was downloading all 7 AI repos, but the download had failed at 0 of 7 and the failure was disclosed only about 30 minutes later when the assistant rechecked. The retry then succeeded with verification at 7 of 7, and the next day the trading library was reported as 8 verified files with a tested data tool. The user asked twice in two days to install libraries inside Muse, so this is a repeating request shape, and a search found no existing skill covering install-then-verify-before-claiming. The deterministic candidate about repeated handoff suppression was rejected because it is a policy matter, not a skill, and the single edit tool failure had no detail or transcript to ground a change.
+  review_after: 2026-12-15T14:35:36.115886+00:00
+  reviewed_at: 2026-11-15T14:35:36.115886+00:00
+  run_id: sirun_f63586991a2d48479274c9bb7c811225

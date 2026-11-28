@@ -1,0 +1,5 @@
+name: colab-freefield-setup
+title: Colab Freefield Setup
+description: Freefield (open-source Higgsfield rebuild) ko free Google Colab T4 GPU par setup karo — Node/torch check, ComfyUI + serve stack, detached serve, smoke test, upscale test, aur T4 ki VRAM limits (recast 15GB par nahi chalega).
+category: Work and knowledge
+include_in_prompt: false

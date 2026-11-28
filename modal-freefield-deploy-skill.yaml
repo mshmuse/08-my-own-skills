@@ -1,0 +1,5 @@
+name: modal-freefield-deploy
+title: Modal Freefield Deploy
+description: "Freefield ko Modal par deploy karne ka procedure — CLI + python-socks fix, token, secrets, volume; BLOCKER: bina payment method ke koi GPU function nahi chalta, $1 credit unlock nahi karta."
+category: Work and knowledge
+include_in_prompt: false

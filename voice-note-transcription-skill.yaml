@@ -1,0 +1,5 @@
+name: voice-note-transcription
+title: Voice Note Transcription
+description: "Voice notes faster-whisper se transcribe karo — Urdu ke liye whisper-small use karo (tiny garbled karta hai), transcripts ~/workspace/transcripts/ mein; garbled transcript ko kabhi user ki baat mat batao."
+category: Work and knowledge
+include_in_prompt: false

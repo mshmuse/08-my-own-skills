@@ -1,0 +1,5 @@
+name: rea-investigation
+title: REA Investigation
+description: Kisi app, binary, website ya capture ko REA (Reverse Engineer Anything) se samjho — observation/inference/unknown alag rakho, target route karo, summary-first analysis, aur har conclusion Evidence ID + limitations ke saath do. CLI se chalta hai, MCP nahi.
+category: Work and knowledge
+include_in_prompt: false
